@@ -1,0 +1,12 @@
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
+torchaudio==2.2.2
+--index-url https://download.pytorch.org/whl/cpu
+
+torchtext==0.17.2
+
+spacy==3.7.5
+sacrebleu==2.4.3
+matplotlib==3.8.4
+tqdm==4.66.5
+numpy==1.26.4
